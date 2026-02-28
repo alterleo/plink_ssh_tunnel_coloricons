@@ -1,0 +1,33 @@
+# SSH Tunnel Monitor Configuration
+# All connection parameters defined here
+
+# SSH Connection Settings
+$SSH_USER = ""
+$SSH_HOST = ""
+$SSH_PORT = ""
+$LOCAL_PORT = "1081"
+
+# Private Key Path (PPK format for PuTTY/Plink)
+$KEY_PATH = "C:\Users\Uzver\.ssh\id_rsa.ppk"
+
+# Plink executable path (must be in PATH or full path)
+$PLINK_PATH = "plink.exe"
+
+# Retry Settings (seconds)
+$RETRY_DELAY = 10
+
+# Log File Path
+$LOG_FILE_PATH = Join-Path $PSScriptRoot "ssh_tunnel.log"
+
+# Tray Icon Settings
+$TRAY_TOOLTIP_PREFIX = "SSH Tunnel"
+$TRAY_TOOLTIP_CONNECTED = "SSH: Connected"
+$TRAY_TOOLTIP_DISCONNECTED = "SSH: Disconnected"
+$TRAY_TOOLTIP_CONNECTING = "SSH: Connecting..."
+$TRAY_TOOLTIP_RETRYING = "SSH: Retrying..."
+$TRAY_TOOLTIP_FAILED = "SSH: Connection Failed"
+$TRAY_TOOLTIP_INITIALIZING = "SSH: Initializing..."
+
+# Icon Paths (relative to script directory)
+$ICON_CONNECTED = Join-Path $PSScriptRoot "assets\icon_green.ico"
+$ICON_DISCONNECTED = Join-Path $PSScriptRoot "assets\icon_red.ico"
